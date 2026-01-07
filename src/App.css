@@ -1,0 +1,138 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  justify-content: center;
+}
+
+.tabs button {
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.tabs button.active {
+  background-color: #646cff;
+  color: white;
+}
+
+.tab-content {
+  padding: 20px;
+}
+
+.Form {
+  min-width: 700px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.Form > button {
+  margin: 10px;
+  padding: 12px 24px;
+  min-width: 200px;
+  font-size: 1.1rem;
+}
+
+.Form > button:disabled {
+  background-color: #cccccc;
+  color: #666666;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.form-card {
+  text-align: left;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto 20px;
+  padding: 30px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  box-sizing: border-box;
+  background-color: #eeeeee;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.multi-entry {
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 1px dashed #eee;
+}
+
+.surgery-codes-section {
+  margin-top: 15px;
+  margin-bottom: 10px;
+  padding: 15px;
+  background-color: rgba(0, 0, 0, 0.02);
+  border-radius: 4px;
+  border: 1px solid #ddd;
+}
+
+.surgery-code-entry {
+  margin-bottom: 10px;
+}
+
+.form-card h3 {
+  margin-top: 0;
+}
+
+.form-group {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 15px;
+}
+
+.form-group label {
+  flex: 0 0 120px;
+  text-align: right;
+  font-weight: bold;
+}
+
+.form-group input, .form-group select {
+  flex: 1;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.remove-button {
+  background-color: #ff4d4f;
+  color: white;
+  padding: 5px 10px;
+  font-size: 0.8rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.button-group {
+  display: flex;
+  gap: 5px;
+}
+
+.error-message {
+  color: #ff4d4f;
+  font-size: 0.8rem;
+  margin-left: 135px;
+  margin-top: -10px;
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+.surgery-code-container {
+  margin-bottom: 5px;
+  font-size: 0.8rem;
+}
